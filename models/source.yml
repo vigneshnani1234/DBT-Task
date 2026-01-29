@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: olist
+    database: dbt-practice-485209
+    schema: dbt_vbodiga
+
+    tables:
+      - name: Payments
+        description: "Raw data of Payments from Olist Brazilian dataset Table"
+
+        columns:
+          - name: order_id
+            tests: 
+              - not_null
+              - unique
+              
+
+
+
+
